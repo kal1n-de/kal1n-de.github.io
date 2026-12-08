@@ -26,8 +26,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          cat release-20261208-03.part-{00..08} > "$RUNNER_TEMP/uro-log.zip"
-          echo "ab064e9c7ebfeb3cb0391a0c12589f998f0d179f880a1c274687ac4a42268d00  $RUNNER_TEMP/uro-log.zip" | sha256sum --check
+          cat release-20261208-04.part-{00..08} > "$RUNNER_TEMP/uro-log.zip"
+          echo "91ea4e8f66139a92529775c99b6304ee5b42a9235685e6186af2df1c61857d74  $RUNNER_TEMP/uro-log.zip" | sha256sum --check
           mkdir -p _site
           unzip -q "$RUNNER_TEMP/uro-log.zip" -d _site
           test -s _site/index.html

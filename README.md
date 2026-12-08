@@ -1,13 +1,11 @@
-# kal1n-de.github.io
+# uro-log · Urologie
 
-uro-log · Urologie für Deutschland und russischsprachige Ärztinnen und Ärzte
+## April R3 · 2026-12-08
 
-## April R2 · 2026-12-08
+The DE/RU release uses the approved shared artwork in the toolbar, contents and home navigation. Mobile service links are in More; shortcut targets remain available above. Raised controls, normal-weight labels, theme colors and contact editors follow the April layout.
 
-The DE/RU release aligns the raised, normal-weight toolbar controls and navigation geometry, removes duplicate appointment links, and adds an offline ABCDE explanation. It restores missing oncology navigation and corrects reviewed clinical and template issues, including urodynamic no-flow handling and duplicated discharge paragraphs. Previous clinical and operative-template corrections remain included.
+The bounded clinical recheck corrects Akeega hepatic impairment wording: Child-Pugh C is contraindicated; Child-Pugh B requires individual benefit-risk assessment and has no established dose adjustment. Previous reviewed clinical and template corrections are preserved. This review does not certify every clinical page.
 
-The clinical review is bounded; it does not certify every page. Sources that could not be rechecked are recorded separately rather than represented as freshly verified.
+Public DE/RU exclude internal clinic contacts, internal N0–N4 worksheets and guideline full-text PDFs. Personal offline PDF import remains available. Protected Halberstadt routing is unchanged.
 
-The anonymous public release excludes internal clinic telephone data, the internal N0–N4 worksheet and publisher guideline full texts. Personal PDF import/export remains available. Protected Halberstadt routing is preserved.
-
-Release: `20261208-02`. The workflow verifies the assembled archive SHA-256: `1ebac9ca451d062654528ae2ca16d89230f402c88ccdfea22d10362dddc51cec`.
+Release `20261208-03`. Verified ZIP SHA-256: `ab064e9c7ebfeb3cb0391a0c12589f998f0d179f880a1c274687ac4a42268d00`.

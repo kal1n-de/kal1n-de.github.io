@@ -1,11 +1,9 @@
-# uro-log · Urologie
+# Uro-log · APRIL R4
 
-## April R3 · 2026-12-08
+Release: 20261208-04.
 
-The DE/RU release uses the approved shared artwork in the toolbar, contents and home navigation. Mobile service links are in More; shortcut targets remain available above. Raised controls, normal-weight labels, theme colors and contact editors follow the April layout.
+Compact consistent toolbar, restored hover and focus, stable navigation dock, aligned clinical action rows and ABCDE panels. The city directory uses 44 cells in four equal columns on desktop; contact cards scroll without pagination.
 
-The bounded clinical recheck corrects Akeega hepatic impairment wording: Child-Pugh C is contraindicated; Child-Pugh B requires individual benefit-risk assessment and has no established dose adjustment. Previous reviewed clinical and template corrections are preserved. This review does not certify every clinical page.
+Only the general DE/RU editions are published here. Internal Halberstadt telephone data, the internal N0–N4 table and full EAU PDFs are excluded. Existing clinical corrections are preserved. The audit is a documented targeted review, not a complete clinical validation of every page.
 
-Public DE/RU exclude internal clinic contacts, internal N0–N4 worksheets and guideline full-text PDFs. Personal offline PDF import remains available. Protected Halberstadt routing is unchanged.
-
-Release `20261208-03`. Verified ZIP SHA-256: `ab064e9c7ebfeb3cb0391a0c12589f998f0d179f880a1c274687ac4a42268d00`.
+Deployment restores release-20261208-04.part-00 through part-08 and verifies SHA-256 91ea4e8f66139a92529775c99b6304ee5b42a9235685e6186af2df1c61857d74 before publication.

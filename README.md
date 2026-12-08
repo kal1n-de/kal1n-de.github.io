@@ -1,9 +1,7 @@
-# uro-log · APRIL R6
+# uro-log · APRIL R7
 
-Release 20261208-06. Approved transparent kidney and prostate emblems, matching favicons and embedded offline icons. Offline-document management is under Settings; clinical pages show related documents while retaining online originals. Download names are Uro-log_DE.html and Uro-log_RU.html; full ZIP and split archives are available.
+Release 20261208-07 corrects the language-selection glyph, theme color of toolbar icons, equal header and wordmark geometry, and the mobile home actions. Notfälle and Leitlinien are inside the main DE/RU home block. Donate is centered above the email address. The original theme-aware Anatomy icon is restored.
 
-The user-approved N0–N4 worksheet is now included in public DE/RU, explicitly identified as a local organizational working scheme rather than the BDA/BDC/VOPM classification. Internal phone data and full EAU PDFs remain excluded. Targeted clinical corrections and synchronized DE/RU DOCX/PDF supplements are included; this is not a complete clinical validation of every page.
+Current CSS is consolidated, contradictory toolbar rules are removed, and offline HTML/ZIP parts are synchronized. Clinical data, source documents, form drafts and the existing public/private boundaries are preserved. Browser checks cover 320–1280 px, Portal light/dark and Desktop, toolbar geometry, mobile navigation, contact editing and wide menu buttons. Print-lifecycle tests passed 3168 assertions with explicit native-print/image doubles; they do not represent physical printing or a full clinical review.
 
-Preservation, runtime DOM, archive reconstruction and checksum checks passed. Visual browser testing of the local preview was blocked by browser policy. Source repositories retain the detailed review records.
-
-Deployment restores release-20261208-06.part-00 through part-08 and verifies SHA-256 344084f65b9da811404e4fdc951977fe6e57af7b16c8c242ebfeb5ccb4f8769f.
+Deployment restores the nine release-20261208-07 parts and verifies SHA-256 90f23863c120b4312dbdbc2bf6ee0a6eaa1be57e94a2caba6a3bd1d95b59b767 before publishing.

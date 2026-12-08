@@ -1,9 +1,7 @@
-# Uro-log · APRIL R4
+# uro-log · APRIL R5
 
-Release: 20261208-04.
+Release 20261208-05. Thin theme-aware SVG icons; uniform toolbar; restored two-line Halberstadt/PCa Zentrum branding; rounded search; removed legacy submenu dock; matching appointment and directory cards.
 
-Compact consistent toolbar, restored hover and focus, stable navigation dock, aligned clinical action rows and ABCDE panels. The city directory uses 44 cells in four equal columns on desktop; contact cards scroll without pagination.
+Public DE/RU distribution only. Internal phone directory, internal OP priority content and full EAU PDFs remain excluded. Clinical content and offline personal-PDF support retained from the reviewed R4 release.
 
-Only the general DE/RU editions are published here. Internal Halberstadt telephone data, the internal N0–N4 table and full EAU PDFs are excluded. Existing clinical corrections are preserved. The audit is a documented targeted review, not a complete clinical validation of every page.
-
-Deployment restores release-20261208-04.part-00 through part-08 and verifies SHA-256 91ea4e8f66139a92529775c99b6304ee5b42a9235685e6186af2df1c61857d74 before publication.
+Build restores and verifies the SHA-256 checked public release before publishing.

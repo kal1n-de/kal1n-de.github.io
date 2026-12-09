@@ -1,50 +1,48 @@
 {
-  "archive_sha256": "90f23863c120b4312dbdbc2bf6ee0a6eaa1be57e94a2caba6a3bd1d95b59b767",
+  "release": "20261209_01",
+  "archive_bytes": 164360989,
+  "archive_sha256": "8252f81437a35eaf509b58c4c0c8fbf4dab0cb4640a2f2f18625890b85c9cbb7",
   "parts": [
     {
-      "name": "release-20261208-07.part-00",
-      "bytes": 20000000,
-      "sha256": "bd9900dbb0dce72dd714aa31b36146305dfacc53da164f09ca2105730c103139"
+      "file": "release-20261209-01.part-00",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-01",
-      "bytes": 20000000,
-      "sha256": "b5a14ec7a545ece1bd1fd9fc08b827bc3b24922582f06d208cb261665bf0ca13"
+      "file": "release-20261209-01.part-01",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-02",
-      "bytes": 20000000,
-      "sha256": "39ffbf2c064c941905b5dde3993e5ac172a9fe00d0cba1fe264a1d949d340d74"
+      "file": "release-20261209-01.part-02",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-03",
-      "bytes": 20000000,
-      "sha256": "2af2a4378bcb48c9cb45015847b6ae468e257d22075d99a29dba7a6d3610dc40"
+      "file": "release-20261209-01.part-03",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-04",
-      "bytes": 20000000,
-      "sha256": "0fbedac9cb70d60ba96fe960f30a2b3d1bc52f3f8dfc17e1060c689087a5dc69"
+      "file": "release-20261209-01.part-04",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-05",
-      "bytes": 20000000,
-      "sha256": "150b3b2ad1eee22fc0f1a8feb1b441438fe505920b8bda70d1a2bd983fbc6301"
+      "file": "release-20261209-01.part-05",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-06",
-      "bytes": 20000000,
-      "sha256": "128d9790bd372f152562df31622fbff5cb6dac86463d4396512406f21568450a"
+      "file": "release-20261209-01.part-06",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-07",
-      "bytes": 20000000,
-      "sha256": "f01f0afc43bdc578b8052aeaeeb2d0f777fab5a665f116d5f307c166bd5c65ee"
+      "file": "release-20261209-01.part-07",
+      "bytes": 20000000
     },
     {
-      "name": "release-20261208-07.part-08",
-      "bytes": 4361585,
-      "sha256": "19fc1529658b795bb6b79d92ba31ff3eb8b33c665a5b8a757ebbeaf96c785f73"
+      "file": "release-20261209-01.part-08",
+      "bytes": 4360989
     }
-  ]
+  ],
+  "html_sha256": {
+    "de": "b4b317feb8d61b2d959dbbe858fefe1fe8f9998f837da7327dfb8fa77e88bde2",
+    "ru": "077347c5c8c34001ae3e2eb9978e68bfb4c936589c394513e5c7d6f55eba3aec"
+  },
+  "verification": "Workflow validates assembled archive SHA-256 before extraction and publication."
 }

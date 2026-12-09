@@ -1,127 +1,123 @@
 {
-  "release": "20261209_03",
-  "date": "2026-12-09",
-  "archive_sha256": "3e75081f9a14e65572af32409917d6130a25c1329b19bf8a162201e98ad4daed",
-  "archive_bytes": 184476838,
+  "release": "20261210_R10",
+  "date": "2026-12-10",
+  "archive_sha256": "83e925734ae1ec9ed23b21fdfe3bcc159546c8d6138ac7a85f0de8ae629f412e",
+  "archive_bytes": 184501464,
   "parts": [
     {
-      "filename": "release-20261209-03.part-00",
+      "filename": "release-20261210-r10.part-00",
       "bytes": 10000000,
-      "sha256": "66d3f161ac885e125066b9270e175cb9f0f38677cdbd183cfce810f559c5f602",
-      "git_blob_sha": "7db391012203ed6615f88a03f7e0885d57becb20"
+      "sha256": "ba2ab2ac8d5aa060587419ecbf66c645935dc49ff2b74a3757d373ed9576b56c",
+      "git_blob_sha": "ca941d54872bc3a4c2a0ee53771fb48fcf316084"
     },
     {
-      "filename": "release-20261209-03.part-01",
+      "filename": "release-20261210-r10.part-01",
       "bytes": 10000000,
-      "sha256": "40174653d932b32d6f690b009cb5075a8d2da344e41a2a47e4161e892a744aaf",
-      "git_blob_sha": "7862bed027f852dc3da6b3325bf15c6dcdf952cd"
+      "sha256": "f2af6798d41e29e714c7ba288d1d0afdc4b6cc2e5f765d899a50c359e36ccd9c",
+      "git_blob_sha": "df9e4194fb114241854f21ced0d62e2eab7a184e"
     },
     {
-      "filename": "release-20261209-03.part-02",
+      "filename": "release-20261210-r10.part-02",
       "bytes": 10000000,
-      "sha256": "50f7f06f829d81cd8a2fae6616af4c4cba5e22fe9d2936f8d4cec24f169ab240",
-      "git_blob_sha": "44dac9822ac5a7490c67ada853d3ba5effb515ec"
+      "sha256": "b40e7ff23190f55c3ab8796526f1c46bb87f98cdac2152505116461f89dee32e",
+      "git_blob_sha": "d7666c19bca65c343cfd96b194333d79262e2424"
     },
     {
-      "filename": "release-20261209-03.part-03",
+      "filename": "release-20261210-r10.part-03",
       "bytes": 10000000,
-      "sha256": "404f4916e7a9c1a2299671da780aa729cbb599affa4c9016efa9f3fdf652bd6e",
-      "git_blob_sha": "734e3dbefbece81a3f46696aacab64dc1f7f0dc3"
+      "sha256": "6dd28d38543a0d8dd22417e6e2110b810caea4c26aa687dd26b864f0677fa7e7",
+      "git_blob_sha": "6ca15464ecdef8bae4fde1e93bb7ede5c2f0291a"
     },
     {
-      "filename": "release-20261209-03.part-04",
+      "filename": "release-20261210-r10.part-04",
       "bytes": 10000000,
-      "sha256": "67c0c4c9b5d3f02f27bf831a801576e661112c4e90c5ea8ac059941a346c961b",
-      "git_blob_sha": "822fae89d268d64bcbcd8a367f2e6b92ed508943"
+      "sha256": "4fb3569addada69ccb0365c232c276eda6c2e4abe3352e6b77e554580fddd2c7",
+      "git_blob_sha": "12512be499484f7c2bca9fc778d2bbccd24885d4"
     },
     {
-      "filename": "release-20261209-03.part-05",
+      "filename": "release-20261210-r10.part-05",
       "bytes": 10000000,
-      "sha256": "5a39b55a83419a508289e3cca43ba6247cc968a63ffdc4e890718b6c1c245921",
-      "git_blob_sha": "273fa0c6cc8afe6367637a60ca3d6ed5e2d4a2ab"
+      "sha256": "9dd1e000cab30942c6fc265a1057a15eba5f6641727617b9ffeb5c063e3766b4",
+      "git_blob_sha": "2cf1ab008a520a123697353de04c99f7d57a78bf"
     },
     {
-      "filename": "release-20261209-03.part-06",
+      "filename": "release-20261210-r10.part-06",
       "bytes": 10000000,
-      "sha256": "4e052f8c2514dedaecde87c5d57f42ab8ada099f53011fbdaf21b3de5586d568",
-      "git_blob_sha": "05b36ad5c7194216e7359188e32552435a31df86"
+      "sha256": "03c7764856e2c6321a4d2e1c7fdedca0226bcbbdc9a177c84af7ce5c50cfa046",
+      "git_blob_sha": "9aab4814c01e68ef07356bdb246939aaa26595c3"
     },
     {
-      "filename": "release-20261209-03.part-07",
+      "filename": "release-20261210-r10.part-07",
       "bytes": 10000000,
-      "sha256": "b62a42ee220ab0e51ad64bb0a74b63df9c4f8877dc11cbe4d778173914640111",
-      "git_blob_sha": "79e6dbc210eabc656e32a114b22742a211308088"
+      "sha256": "98439b553242e9014c6290e3234e83ef24a53b833b60783afa83820b9fd719e8",
+      "git_blob_sha": "016d877db17dda8e4ea0b003d010ba97c0ec9c19"
     },
     {
-      "filename": "release-20261209-03.part-08",
+      "filename": "release-20261210-r10.part-08",
       "bytes": 10000000,
-      "sha256": "960ce23dac7bb5a5b5ed13977d4fbf6d7bc74ab12c8097bdb92cd21ac955bd65",
-      "git_blob_sha": "0b637b5d8aa90a2a5dd7404d592fcfde64d9ce88"
+      "sha256": "ac34ad50819366852c723ef613e3cba02011561eb1abc4e17ffe89f42e2fca75",
+      "git_blob_sha": "4433ed52aa80037ec641f767a7dcbed1ee9a60dd"
     },
     {
-      "filename": "release-20261209-03.part-09",
+      "filename": "release-20261210-r10.part-09",
       "bytes": 10000000,
-      "sha256": "4cd24793f8fda85633cd223c28da043513179c0d2a821837459b185911bc70d7",
-      "git_blob_sha": "6358c1de60900fa7528e1e4183b0360b3dfc92fa"
+      "sha256": "a4616e316ede557b9e7c3fe0aecb7d8e06be6f74cd008235f9208696a7a6476e",
+      "git_blob_sha": "8a214341628e880d9dcac7649d773d54d829146d"
     },
     {
-      "filename": "release-20261209-03.part-10",
+      "filename": "release-20261210-r10.part-10",
       "bytes": 10000000,
-      "sha256": "7f1dde5158393e22ef24db72443d5a62f60038c4c0869619cfead08c13749202",
-      "git_blob_sha": "e75c4c9cae33e95e919c32e19d7482ae7e07caa9"
+      "sha256": "793f150dd72e97a1f58fd7a6d0ed983da220a30f08b80d350876a92f86bec47e",
+      "git_blob_sha": "b05ffc06381728755a86e0a38c70db5fb2035b6d"
     },
     {
-      "filename": "release-20261209-03.part-11",
+      "filename": "release-20261210-r10.part-11",
       "bytes": 10000000,
-      "sha256": "89eb2f6cc701af9ef3399826e950b0764698e02ec081cbb532bf8bc110206e77",
-      "git_blob_sha": "e0c3d98c0ab1d8454ed87bf9f537a0f9fbb79aa8"
+      "sha256": "7c8355dfeab626007ecf3fc7006cf890782c574c47614c9a78bb5482588cbd01",
+      "git_blob_sha": "c636956210545b4948447976aff18d54bbeb27fd"
     },
     {
-      "filename": "release-20261209-03.part-12",
+      "filename": "release-20261210-r10.part-12",
       "bytes": 10000000,
-      "sha256": "6a1bf1a2c1748b6a6e00085453cc6a0217e05e43996049e7cbf6e80f7187ab9b",
-      "git_blob_sha": "6e5f6120caef2bf3afc12ceedd61eb27cd6e3199"
+      "sha256": "3dab851d727209947994085a4215e000043f3859e98cfc51f71737a997a4e7f7",
+      "git_blob_sha": "c562d8cc102002c105e395597708c5a4711a5fe5"
     },
     {
-      "filename": "release-20261209-03.part-13",
+      "filename": "release-20261210-r10.part-13",
       "bytes": 10000000,
-      "sha256": "6508c8a3f09f3bb6fc68b77d0102efe58833da22072ec28654866b822bd0cb20",
-      "git_blob_sha": "1a902c6306c563daeb4cd1f41405c95b06bd7055"
+      "sha256": "e86ea94ad2194cb497410675a50ccc00f2c129b234a549fc92daa9c2d0d2b728",
+      "git_blob_sha": "f0bf89ff3ed1f4a331d3c1f1b05f7a126270270f"
     },
     {
-      "filename": "release-20261209-03.part-14",
+      "filename": "release-20261210-r10.part-14",
       "bytes": 10000000,
-      "sha256": "f2cd99d518113d2cb4474c29bec453b347edd9619a8dfcddaab171c4fb595702",
-      "git_blob_sha": "b67889e98e921032657f802cdd7110d82be2bae0"
+      "sha256": "949a98d445b3e7c82fdf53beac08e56dfb2e339932db95b6cb1e793966d5a4a6",
+      "git_blob_sha": "410d132c220fe9e04514c0495e36475f69731cca"
     },
     {
-      "filename": "release-20261209-03.part-15",
+      "filename": "release-20261210-r10.part-15",
       "bytes": 10000000,
-      "sha256": "05a09bb4cff5db42cd39becb86255b122077d8d46523dfb2bc05213d1ce92906",
-      "git_blob_sha": "6ccdf763e647bc76d8365721c6816760493ee5f9"
+      "sha256": "6c79e0bd295a6d4e70348e4e45cbbead15998e56524e493d27de8be4cfc7b362",
+      "git_blob_sha": "cc88e834aaf7903e205428ca30519ba624acb296"
     },
     {
-      "filename": "release-20261209-03.part-16",
+      "filename": "release-20261210-r10.part-16",
       "bytes": 10000000,
-      "sha256": "e4ce857abee36a61eaa0fa72e9b7dae722b3c42b1d786698e25ca8824adb8fac",
-      "git_blob_sha": "c8430a9a357828d91722f0397bd6e2f71f1e5f0b"
+      "sha256": "a0c6270a4239e82d79fc6d45cb8ec03dd29da609d35ca7087824b0e9b687bbe7",
+      "git_blob_sha": "3ff45ff600dd3e8d1eedea272d2504d4138fc8d8"
     },
     {
-      "filename": "release-20261209-03.part-17",
+      "filename": "release-20261210-r10.part-17",
       "bytes": 10000000,
-      "sha256": "a91cc53a6b71a7d003c8947dfd612d408752244dd42e9ad100a526cd99553f38",
-      "git_blob_sha": "b36495b011af4e66fc66eb2fa315218316c7312f"
+      "sha256": "a1b9671ad4e9132697fc92182b31593d835d67752d02484853d59b6315f69d68",
+      "git_blob_sha": "f7132fa7db422a5fa1d3ac9b8dff0f8da4a9ca26"
     },
     {
-      "filename": "release-20261209-03.part-18",
-      "bytes": 4476838,
-      "sha256": "8a0de99e9dc97388e0543bb83d212f1648dc799e033c038df8c56f68a21c51e4",
-      "git_blob_sha": "5ee2211906d2e4dd3f9d8cd3488aa4884c3fa5bd"
+      "filename": "release-20261210-r10.part-18",
+      "bytes": 4501464,
+      "sha256": "26ff97643cdedb326a5b07f7345e49bac7026731bb0d13fb9bbfee52d603f4d0",
+      "git_blob_sha": "fe971e69f7076626e258e0216e01587271f38c76"
     }
   ],
-  "patch_counts": {
-    "de": 214,
-    "ru": 494
-  },
-  "validation": "Exact reviewed patches, source-linked clinical audit, archive CRC and split reconstruction; see detailed release report for scope and limitations."
+  "validation": "Four standalone ZIPs and all split parts verified; 58 guarded clinical field corrections across the four editions; unchanged inherited content compared against R9."
 }

@@ -1,0 +1,103 @@
+{
+  "release": "20261210_R12",
+  "date": "2026-12-10",
+  "archive_sha256": "a1e914c9ac23aed7cb39a6a768dc6ec9d4834b48cfafa6c5a99788288d4a1aee",
+  "archive_bytes": 184505335,
+  "parts": [
+    {
+      "filename": "release-20261210-r12.part-00",
+      "bytes": 10000000,
+      "sha256": "95292839058194c50c210165a5ce141de5b724afa0d1b80c4e4957cafc67a97b"
+    },
+    {
+      "filename": "release-20261210-r12.part-01",
+      "bytes": 10000000,
+      "sha256": "d41c2f167471aa11378ecb824118b053636ccaecc8649e3f72f030cfde1ba386"
+    },
+    {
+      "filename": "release-20261210-r12.part-02",
+      "bytes": 10000000,
+      "sha256": "a06b636dece037b59b4f92fd7a076f8a1cc23a9ffbd9b65a73c10dc37808fc1c"
+    },
+    {
+      "filename": "release-20261210-r12.part-03",
+      "bytes": 10000000,
+      "sha256": "f97c8bd229908600979db8fcb2f8d9f42a10b3f3360942a8a8618ba9cdd169ca"
+    },
+    {
+      "filename": "release-20261210-r12.part-04",
+      "bytes": 10000000,
+      "sha256": "b6f4eaa31f4f5404be1ccc51b215dddd8027d271b7a2b9be3747332d61cc4fc5"
+    },
+    {
+      "filename": "release-20261210-r12.part-05",
+      "bytes": 10000000,
+      "sha256": "b2af59e06afca495fa333981d13d0d18af03755b6afbf9f13c6406b04ba6da8c"
+    },
+    {
+      "filename": "release-20261210-r12.part-06",
+      "bytes": 10000000,
+      "sha256": "ad91e03c82ff16f9b6a40306ae1f2187744e50a8d2374954b7b6ff1208e4d73f"
+    },
+    {
+      "filename": "release-20261210-r12.part-07",
+      "bytes": 10000000,
+      "sha256": "9595176703c0716b93b7609ee07bed28779520b32c585d661f95d4f4db600204"
+    },
+    {
+      "filename": "release-20261210-r12.part-08",
+      "bytes": 10000000,
+      "sha256": "3ca82e1aa3d65e0cade1b0b4d7276e7c373ff14a8f16d6d49c922613a9b08f74"
+    },
+    {
+      "filename": "release-20261210-r12.part-09",
+      "bytes": 10000000,
+      "sha256": "9a09debe78c04939f62b922e3eb406beefcf147fffbc74cf9411d78273083dbf"
+    },
+    {
+      "filename": "release-20261210-r12.part-10",
+      "bytes": 10000000,
+      "sha256": "7b54a7f848cf7a0572675d196aaf124ed090fe31e741269b57b1322928492305"
+    },
+    {
+      "filename": "release-20261210-r12.part-11",
+      "bytes": 10000000,
+      "sha256": "cd836e7aeae214c6e33ed3d3cb87b23538d3088825bffe42f7a522503f236ac8"
+    },
+    {
+      "filename": "release-20261210-r12.part-12",
+      "bytes": 10000000,
+      "sha256": "521ee2f3d71ef93cdced38ba0bc1ff2a2629eb2d68e407b31c96e9e826853d05"
+    },
+    {
+      "filename": "release-20261210-r12.part-13",
+      "bytes": 10000000,
+      "sha256": "b02cb262afaa1a9fa6266d60ac3a330dd048d09355b2a800721f10b6f4314614"
+    },
+    {
+      "filename": "release-20261210-r12.part-14",
+      "bytes": 10000000,
+      "sha256": "9e643e6ee15abe6174dd37966e857fd250f473b970e6be6498b2f0c519caa89b"
+    },
+    {
+      "filename": "release-20261210-r12.part-15",
+      "bytes": 10000000,
+      "sha256": "8f6a667d9b74c593775b9ef888b0fb352ffe4bb1768e718100ceda222e1718ea"
+    },
+    {
+      "filename": "release-20261210-r12.part-16",
+      "bytes": 10000000,
+      "sha256": "c0cb36938547129adf56888fc6b08b727c82b7d620b7dce44db523bd497421ed"
+    },
+    {
+      "filename": "release-20261210-r12.part-17",
+      "bytes": 10000000,
+      "sha256": "a8ee3111faf9637ddb5e140b5626922ba78edfcfaf23d999a863da4847499a76"
+    },
+    {
+      "filename": "release-20261210-r12.part-18",
+      "bytes": 4505335,
+      "sha256": "26688b91bd0abed618a4c4dabf80f882c24966a86753d5c1e090c4adb6481936"
+    }
+  ]
+}

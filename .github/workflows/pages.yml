@@ -30,6 +30,9 @@ jobs:
           echo "a1e914c9ac23aed7cb39a6a768dc6ec9d4834b48cfafa6c5a99788288d4a1aee  $RUNNER_TEMP/uro-log.zip" | sha256sum --check
           mkdir -p _site
           unzip -q "$RUNNER_TEMP/uro-log.zip" -d _site
+          echo "20f8e0ac68e764ebb1d85901a7f99039c91e431b1ac4cd048d6b5d8c8e3a7219  release-20261210-r13.delta.zip" | sha256sum --check
+          unzip -p release-20261210-r13.delta.zip restore.py > "$RUNNER_TEMP/restore-uro.py"
+          python3 "$RUNNER_TEMP/restore-uro.py" release-20261210-r13.delta.zip _site
           test -s _site/index.html
           test -s _site/de/index.html
           test -s _site/ru/index.html

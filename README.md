@@ -1,5 +1,17 @@
-# uro-log · MAY R12 — 10.12.2026
+# uro-log · MAY R25
 
-Accepted MAY layouts across DE/RU: consistent day/night control, header, home frames, settings and mobile menus. Clinical models are unchanged from R10. Four offline ZIPs and 17 email parts were checked with CRC and byte-for-byte reconstruction. Browser checks cover the actual desktop and constrained mobile layouts; physical iPhone and AMEOS workstation testing are not claimed.
+[Deutsch](https://uro-log.de/de/) · [Русский](https://uro-log.de/ru/)
 
-Deployment restores release-20261210-r12.part-00 through 18 and verifies SHA-256 a1e914c9ac23aed7cb39a6a768dc6ec9d4834b48cfafa6c5a99788288d4a1aee. Protected Halberstadt/PCa contents are not part of this public package.
+## Public release
+
+The current release is `20261215_R25` (15 December 2026). GitHub Pages publishes the generated `_site` directory. The private Halberstadt and PCa editions are separate.
+
+## Build inputs
+
+[Publish uro-log](.github/workflows/pages.yml) defines the build order and checksums.
+
+1. Join the 19 parts of the R12 base archive in numeric order, from `00` through `18`. The [R12 manifest](release-20261210-r12.json) lists each part and its checksum.
+2. Apply R13, R14, R15, R16, R17, R18, R19, R21, R22, R24 and R25 in that order.
+3. Verify both language editions and their download manifests before deployment.
+
+Keep the base archive and every update until a new full build replaces this chain. Earlier standalone archives remain in Git history.
